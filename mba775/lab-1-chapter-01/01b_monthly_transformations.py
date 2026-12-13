@@ -17,7 +17,7 @@ rate = load_dff("dff.csv")
 
 START = "2020-01-01"
 recent = rate.loc[START:]
-
+# test 12.13.2023 1.18 + 12
 # ---------------------------------------------------------------------------
 banner("1. Selecting the first of each month")
 
