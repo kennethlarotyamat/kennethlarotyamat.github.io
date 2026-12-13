@@ -21,7 +21,7 @@ believe we asked for.
 # PS D:\GitHub> 
 # i basically had to install pandas
 # now i'm going to try running this again. 
-
+# test 12.13.2023 1.16
 
 import pandas as pd
 # do I have the setting on or off that allows claude to run code?
