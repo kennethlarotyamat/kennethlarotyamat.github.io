@@ -15,9 +15,17 @@ errors, and corrections.-Maintaining decision logs, validation evidence, meeting
 project trackers, and progress documentation.-Helping prepare staff training materials, 
 lessons learned, and grant reports.
 
-Job Requirements:-Strong attention to detail and ability to organize and document complex information.-Ability to communicate findings clearly to technical and nontechnical colleagues.-Ability to follow procedures for handling sensitive institutional information.-Ability to work collaboratively, meet deadlines, and identify results that need further review.-Experience with data analysis, technical writing, SQL, Python, Excel, metadata, or data governance is helpful.-Experience using Claude AI for research, analysis, coding, or documentation is a plus.
+Job Requirements:-Strong attention to detail and ability to organize and document complex 
+information.-Ability to communicate findings clearly to technical and nontechnical colleagues.
+-Ability to follow procedures for handling sensitive institutional information.-Ability to 
+work collaboratively, meet deadlines, and identify results that need further review.-Experience 
+with data analysis, technical writing, SQL, Python, Excel, metadata, or data governance is 
+helpful.-Experience using Claude AI for research, analysis, coding, or documentation is a plus.
 
-Minimum position eligibility requirements:-Must be a currently enrolled UNLV student. During summer, must be enrolled for summer or the following Fall semester.-Must meet and maintain minimum enrollment and GPA requirements:Domestic graduate students: 3 credits per semester in Fall and Spring; 3.0 GPA.International graduate students: 9 credits per semester in Fall and Spring; 3.0 GPA.
+Minimum position eligibility requirements:-Must be a currently enrolled UNLV student. During summer, must 
+be enrolled for summer or the following Fall semester.-Must meet and maintain minimum enrollment and GPA 
+requirements:Domestic graduate students: 3 credits per semester in Fall and Spring; 3.0 GPA.International 
+graduate students: 9 credits per semester in Fall and Spring; 3.0 GPA.
 
 Hourly Rate:$25 per hour.
 
