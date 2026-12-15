@@ -114,3 +114,25 @@ UNLV is flipping the usual order (where data groundwork comes before AI) by usin
 
 The big question: How much institutional meaning can AI reliably infer from university systems, and where does human judgment in data management remain essential?
 
+About the project
+UNLV is testing how AI can help staff discover, define, govern, and use institutional data. The project aims to make trusted data definitions and documentation reusable across student support, research, and institutional decision-making.
+
+What the graduate assistants will do
+We are hiring two graduate students to support governance and semantic cataloging, evaluation, and documentation. Both students may work in all of these areas as project needs change.
+
+Catalog selected data assets, fields, definitions, and source relationships.
+Compare terms and measures across systems and flag conflicting or missing definitions for staff review.
+Review AI-generated descriptions, mappings, and analytic outputs against source documentation.
+Record data lineage, proposed definitions, and decisions made by institutional experts.
+Score evaluation samples and track accepted findings, errors, corrections, and reasons for rejection.
+Maintain decision logs, validation evidence, meeting notes, and progress documentation.
+Help prepare staff training materials, lessons learned, and the grant’s final report.
+Suggested skills and competencies
+Applicants should be organized, attentive to detail, able to explain findings clearly, and comfortable working with technical and nontechnical colleagues. They should exercise sound judgment when information is incomplete and follow requirements for handling sensitive institutional data.
+
+Experience with SQL, Python, Excel, data analysis, technical writing, data dictionaries, metadata, or data governance is helpful. Experience using Claude AI to support research, analysis, coding, or documentation is a plus. Familiarity with AI evaluation, Microsoft Fabric, Purview, Oracle, SQL Server, or higher education data is also welcome.
+
+Experience with every tool is not required. Training and assignments will reflect each student’s skills and the project’s needs.
+
+Eligibility
+Applicants must be enrolled in a UNLV graduate program during the applicable appointment terms and meet university requirements for graduate student employment.
