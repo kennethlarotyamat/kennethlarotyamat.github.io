@@ -1,0 +1,18 @@
+
+
+UNLV seeks two Graduate Student Analysts to support its AI Institutional Transformation 
+Learning Grant from February through September 2027. The students will help analyze and 
+document institutional data, verify AI-generated findings, and record project decisions. 
+Their work will help UNLV develop reusable, trusted data definitions for student support, 
+research, and institutional decision-making. Both students may perform duties across all 
+areas of the project.
+
+Duties include:-Cataloging data assets, field definitions, source relationships, and data lineage.-Comparing definitions across systems and documenting conflicts or gaps for staff review.-Reviewing AI-generated descriptions, mappings, and analyses against source documentation.-Scoring evaluation samples and tracking accepted findings, errors, and corrections.-Maintaining decision logs, validation evidence, meeting notes, project trackers, and progress documentation.-Helping prepare staff training materials, lessons learned, and grant reports.
+
+Job Requirements:-Strong attention to detail and ability to organize and document complex information.-Ability to communicate findings clearly to technical and nontechnical colleagues.-Ability to follow procedures for handling sensitive institutional information.-Ability to work collaboratively, meet deadlines, and identify results that need further review.-Experience with data analysis, technical writing, SQL, Python, Excel, metadata, or data governance is helpful.-Experience using Claude AI for research, analysis, coding, or documentation is a plus.
+
+Minimum position eligibility requirements:-Must be a currently enrolled UNLV student. During summer, must be enrolled for summer or the following Fall semester.-Must meet and maintain minimum enrollment and GPA requirements:Domestic graduate students: 3 credits per semester in Fall and Spring; 3.0 GPA.International graduate students: 9 credits per semester in Fall and Spring; 3.0 GPA.
+
+Hourly Rate:$25 per hour.
+
+Hours Expected:Up to 20 hours per week, with a maximum of 640 paid hours per student for the February–September 2027 appointment. Typical shifts will be scheduled between 8 a.m. and 5 p.m., Monday through Friday, around academic schedules and project needs.
