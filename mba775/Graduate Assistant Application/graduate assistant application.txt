@@ -135,4 +135,5 @@ Experience with SQL, Python, Excel, data analysis, technical writing, data dicti
 Experience with every tool is not required. Training and assignments will reflect each student’s skills and the project’s needs.
 
 Eligibility
-Applicants must be enrolled in a UNLV graduate program during the applicable appointment terms and meet university requirements for graduate student employment.
+Applicants must be enrolled in a UNLV graduate program during the applicable appointment terms and meet university 
+requirements for graduate student employment.
