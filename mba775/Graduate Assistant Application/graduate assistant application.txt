@@ -104,3 +104,13 @@ Jonathan Hilpert, assistant vice president for research engagement, Division of 
 For questions about the project, please contact Shellie Brattain-Mazzella at shellie.brattain@unlv.edu. 
 
 https://www.it.unlv.edu/news/unlv-receives-150000-grant-explore-new-approach-ai-higher-education
+
+https://www.gatesfoundation.org/stories/13-colleges-and-universities-exploring-what-ai-transformation-really-takes
+
+University of Nevada, Las Vegas (Las Vegas, NV)
+
+
+UNLV is flipping the usual order (where data groundwork comes before AI) by using AI to help build the trusted data foundation that AI itself depends on. That foundation will make clear what institutional measures mean, who can use which data, and how results were produced. To build it, AI will help identify and organize data across university systems and suggest consistent definitions, with university experts responsible for reviewing and validating the results.
+
+The big question: How much institutional meaning can AI reliably infer from university systems, and where does human judgment in data management remain essential?
+
