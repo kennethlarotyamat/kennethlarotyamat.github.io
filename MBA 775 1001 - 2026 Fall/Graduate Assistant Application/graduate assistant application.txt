@@ -244,9 +244,14 @@ To develop ways to work with student data, AI will use synthetic values (made-up
 UNLV will test the approach in three stages of increasing risk and confirm that the safeguards work before testing any tools directly with students. The stages are:
 
 Research: Help faculty identify relevant funding opportunities and potential research collaborators.
-Academic advising: Help authorized advisors better understand students' academic progress and recognize when additional support may be needed.
-Student support: Later test whether an AI tool can accurately answer questions about degree requirements, deadlines, and campus resources using verified university data.
-During the 2026-27 academic year, UNLV will examine what AI can do reliably, where human expertise remains essential, and whether the approach can improve university operations. UNLV will share its findings, including challenges and lessons learned, to help other colleges and universities assess similar approaches.
+
+Academic advising: Help authorized advisors better understand students' academic progress and recognize 
+when additional support may be needed.
+Student support: Later test whether an AI tool can accurately answer questions about degree requirements, 
+deadlines, and campus resources using verified university data.
+During the 2026-27 academic year, UNLV will examine what AI can do reliably, where human expertise remains 
+essential, and whether the approach can improve university operations. UNLV will share its findings, including 
+challenges and lessons learned, to help other colleges and universities assess similar approaches.
 
 Project Team
 
