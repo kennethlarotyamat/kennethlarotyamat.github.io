@@ -110,15 +110,21 @@ https://www.gatesfoundation.org/stories/13-colleges-and-universities-exploring-w
 University of Nevada, Las Vegas (Las Vegas, NV)
 
 
-UNLV is flipping the usual order (where data groundwork comes before AI) by using AI to help build the trusted data foundation that AI itself depends on. That foundation will make clear what institutional measures mean, who can use which data, and how results were produced. To build it, AI will help identify and organize data across university systems and suggest consistent definitions, with university experts responsible for reviewing and validating the results.
+UNLV is flipping the usual order (where data groundwork comes before AI) by using AI to help build the trusted data 
+foundation that AI itself depends on. That foundation will make clear what institutional measures mean, who can use 
+which data, and how results were produced. To build it, AI will help identify and organize data across university 
+systems and suggest consistent definitions, with university experts responsible for reviewing and validating the results.
 
-The big question: How much institutional meaning can AI reliably infer from university systems, and where does human judgment in data management remain essential?
+The big question: How much institutional meaning can AI reliably infer from university systems, and where does human 
+judgment in data management remain essential?
 
 About the project
-UNLV is testing how AI can help staff discover, define, govern, and use institutional data. The project aims to make trusted data definitions and documentation reusable across student support, research, and institutional decision-making.
+UNLV is testing how AI can help staff discover, define, govern, and use institutional data. The project aims to make 
+trusted data definitions and documentation reusable across student support, research, and institutional decision-making.
 
 What the graduate assistants will do
-We are hiring two graduate students to support governance and semantic cataloging, evaluation, and documentation. Both students may work in all of these areas as project needs change.
+We are hiring two graduate students to support governance and semantic cataloging, evaluation, and documentation. 
+Both students may work in all of these areas as project needs change.
 
 Catalog selected data assets, fields, definitions, and source relationships.
 Compare terms and measures across systems and flag conflicting or missing definitions for staff review.
