@@ -133,7 +133,10 @@ comfortable working with technical and nontechnical colleagues. They should exer
 judgment when information is incomplete and follow requirements for handling sensitive 
 institutional data.
 
-Experience with SQL, Python, Excel, data analysis, technical writing, data dictionaries, metadata, or data governance is helpful. Experience using Claude AI to support research, analysis, coding, or documentation is a plus. Familiarity with AI evaluation, Microsoft Fabric, Purview, Oracle, SQL Server, or higher education data is also welcome.
+Experience with SQL, Python, Excel, data analysis, technical writing, data dictionaries, metadata, 
+or data governance is helpful. Experience using Claude AI to support research, analysis, coding, or 
+documentation is a plus. Familiarity with AI evaluation, Microsoft Fabric, Purview, Oracle, SQL Server, 
+or higher education data is also welcome.
 
 Experience with every tool is not required. Training and assignments will reflect each student’s skills and the project’s needs.
 
