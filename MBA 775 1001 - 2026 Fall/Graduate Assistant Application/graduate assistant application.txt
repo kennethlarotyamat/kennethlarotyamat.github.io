@@ -149,3 +149,157 @@ Experience with every tool is not required. Training and assignments will reflec
 Eligibility
 Applicants must be enrolled in a UNLV graduate program during the applicable appointment terms and meet university 
 requirements for graduate student employment.
+
+Graduate Student Analyst – AI Data Governance and Evaluation
+Posted 5 days ago∙Apply by January 8, 2027 at 11:59 PM
+
+
+
+
+UNLV seeks two Graduate Student Analysts to support its AI Institutional Transformation 
+Learning Grant from February through September 2027. The students will help analyze and 
+document institutional data, verify AI-generated findings, and record project decisions. 
+Their work will help UNLV develop reusable, trusted data definitions for student support, 
+research, and institutional decision-making. Both students may perform duties across all 
+areas of the project.
+
+Duties include:-Cataloging data assets, field definitions, source relationships, 
+and data lineage.-Comparing definitions across systems and documenting conflicts 
+or gaps for staff review.-Reviewing AI-generated descriptions, mappings, and analyses 
+against source documentation.-Scoring evaluation samples and tracking accepted findings, 
+errors, and corrections.-Maintaining decision logs, validation evidence, meeting notes, 
+project trackers, and progress documentation.-Helping prepare staff training materials, 
+lessons learned, and grant reports.
+
+Job Requirements:-Strong attention to detail and ability to organize and document complex 
+information.-Ability to communicate findings clearly to technical and nontechnical colleagues.
+-Ability to follow procedures for handling sensitive institutional information.-Ability to 
+work collaboratively, meet deadlines, and identify results that need further review.-Experience 
+with data analysis, technical writing, SQL, Python, Excel, metadata, or data governance is 
+helpful.-Experience using Claude AI for research, analysis, coding, or documentation is a plus.
+
+Minimum position eligibility requirements:-Must be a currently enrolled UNLV student. During summer, must 
+be enrolled for summer or the following Fall semester.-Must meet and maintain minimum enrollment and GPA 
+requirements:Domestic graduate students: 3 credits per semester in Fall and Spring; 3.0 GPA.International 
+graduate students: 9 credits per semester in Fall and Spring; 3.0 GPA.
+
+Hourly Rate:$25 per hour.
+
+Hours Expected:Up to 20 hours per week, with a maximum of 640 paid hours per student for the February–September 
+2027 appointment. Typical shifts will be scheduled between 8 a.m. and 5 p.m., Monday through Friday, around 
+academic schedules and project needs.
+
+Now hiring · 2 positions
+
+Graduate Student Assistants
+UNLV AI Institutional Transformation Learning Grant
+
+Appointment	February–September 2027
+Pay	$25 per hour
+Schedule	Up to 20 hours per week and up to 640 total paid hours per student
+Maximum wages	$16,000 per student
+About the project
+UNLV is testing how AI can help staff discover, define, govern, and use institutional data. 
+The project aims to make trusted data definitions and documentation reusable across student 
+support, research, and institutional decision-making.
+
+What the graduate assistants will do
+We are hiring two graduate students to support governance and semantic cataloging, evaluation, 
+and documentation. Both students may work in all of these areas as project needs change.
+
+Catalog selected data assets, fields, definitions, and source relationships.
+Compare terms and measures across systems and flag conflicting or missing definitions for staff review.
+Review AI-generated descriptions, mappings, and analytic outputs against source documentation.
+Record data lineage, proposed definitions, and decisions made by institutional experts.
+Score evaluation samples and track accepted findings, errors, corrections, and reasons for rejection.
+Maintain decision logs, validation evidence, meeting notes, and progress documentation.
+Help prepare staff training materials, lessons learned, and the grant’s final report.
+Suggested skills and competencies
+Applicants should be organized, attentive to detail, able to explain findings clearly, and 
+comfortable working with technical and nontechnical colleagues. They should exercise sound 
+judgment when information is incomplete and follow requirements for handling sensitive institutional data.
+
+Experience with SQL, Python, Excel, data analysis, technical writing, data dictionaries, 
+metadata, or data governance is helpful. Experience using Claude AI to support research, 
+analysis, coding, or documentation is a plus. Familiarity with AI evaluation, Microsoft Fabric, 
+Purview, Oracle, SQL Server, or higher education data is also welcome.
+
+Experience with every tool is not required. Training and assignments will reflect each student’s 
+skills and the project’s needs.
+
+Eligibility
+Applicants must be enrolled in a UNLV graduate program during the applicable appointment 
+terms and meet university requirements for graduate student employment.
+
+UNLV Receives $150,000 Grant to Explore New Approach to AI in Higher Education
+
+NLV has received a $150,000 grant from the Gates Foundation to explore whether artificial intelligence (AI) can help the university better understand and use data to support students, advance research, and improve campus operations.
+
+UNLV is one of 13 colleges and universities selected from 243 applicants across 45 states for the foundation's AI Transformation Learning Grants initiative.
+
+UNLV will reverse a common sequence of AI adoption by using AI to help build the trusted data foundation before deploying tools that depend on it. AI will help find and organize data across university systems and flag conflicting definitions. University experts will decide which definitions to use so verified data can be shared across projects.
+
+To develop ways to work with student data, AI will use synthetic values (made-up examples) without seeing students’ personal identifiers. UNLV will check the results against actual data in a secure, controlled environment.
+
+UNLV will test the approach in three stages of increasing risk and confirm that the safeguards work before testing any tools directly with students. The stages are:
+
+Research: Help faculty identify relevant funding opportunities and potential research collaborators.
+Academic advising: Help authorized advisors better understand students' academic progress and recognize when additional support may be needed.
+Student support: Later test whether an AI tool can accurately answer questions about degree requirements, deadlines, and campus resources using verified university data.
+During the 2026-27 academic year, UNLV will examine what AI can do reliably, where human expertise remains essential, and whether the approach can improve university operations. UNLV will share its findings, including challenges and lessons learned, to help other colleges and universities assess similar approaches.
+
+Project Team
+
+Shellie Brattain-Mazzella, manager of data services, Office of Information Technology
+John “Skip” Crooker, vice provost for decision support, Office of Information Technology
+Jonathan Hilpert, assistant vice president for research engagement, Division of Research
+For questions about the project, please contact Shellie Brattain-Mazzella at shellie.brattain@unlv.edu. 
+
+https://www.it.unlv.edu/news/unlv-receives-150000-grant-explore-new-approach-ai-higher-education
+
+https://www.gatesfoundation.org/stories/13-colleges-and-universities-exploring-what-ai-transformation-really-takes
+
+University of Nevada, Las Vegas (Las Vegas, NV)
+
+
+UNLV is flipping the usual order (where data groundwork comes before AI) by using AI to help build the trusted data 
+foundation that AI itself depends on. That foundation will make clear what institutional measures mean, who can use 
+which data, and how results were produced. To build it, AI will help identify and organize data across university 
+systems and suggest consistent definitions, with university experts responsible for reviewing and validating the results.
+
+The big question: How much institutional meaning can AI reliably infer from university systems, and where does human 
+judgment in data management remain essential?
+
+About the project
+UNLV is testing how AI can help staff discover, define, govern, and use institutional data. The project aims to make 
+trusted data definitions and documentation reusable across student support, research, and institutional decision-making.
+
+What the graduate assistants will do
+We are hiring two graduate students to support governance and semantic cataloging, evaluation, and documentation. 
+Both students may work in all of these areas as project needs change.
+
+Catalog selected data assets, fields, definitions, and source relationships.
+Compare terms and measures across systems and flag conflicting or missing definitions for staff review.
+Review AI-generated descriptions, mappings, and analytic outputs against source documentation.
+Record data lineage, proposed definitions, and decisions made by institutional experts.
+Score evaluation samples and track accepted findings, errors, corrections, and reasons for rejection.
+Maintain decision logs, validation evidence, meeting notes, and progress documentation.
+Help prepare staff training materials, lessons learned, and the grant’s final report.
+Suggested skills and competencies
+Applicants should be organized, attentive to detail, able to explain findings clearly, and 
+comfortable working with technical and nontechnical colleagues. They should exercise sound 
+judgment when information is incomplete and follow requirements for handling sensitive 
+institutional data.
+
+Experience with SQL, Python, Excel, data analysis, technical writing, data dictionaries, metadata, 
+or data governance is helpful. Experience using Claude AI to support research, analysis, coding, or 
+documentation is a plus. 
+
+Familiarity with AI evaluation, Microsoft Fabric, Purview, Oracle, SQL Server, 
+or higher education data is also welcome.
+
+Experience with every tool is not required. Training and assignments will reflect each student’s skills and the project’s needs.
+
+Eligibility
+Applicants must be enrolled in a UNLV graduate program during the applicable appointment terms and meet university 
+requirements for graduate student employment.
