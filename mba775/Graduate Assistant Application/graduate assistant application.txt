@@ -128,7 +128,10 @@ Score evaluation samples and track accepted findings, errors, corrections, and r
 Maintain decision logs, validation evidence, meeting notes, and progress documentation.
 Help prepare staff training materials, lessons learned, and the grant’s final report.
 Suggested skills and competencies
-Applicants should be organized, attentive to detail, able to explain findings clearly, and comfortable working with technical and nontechnical colleagues. They should exercise sound judgment when information is incomplete and follow requirements for handling sensitive institutional data.
+Applicants should be organized, attentive to detail, able to explain findings clearly, and 
+comfortable working with technical and nontechnical colleagues. They should exercise sound 
+judgment when information is incomplete and follow requirements for handling sensitive 
+institutional data.
 
 Experience with SQL, Python, Excel, data analysis, technical writing, data dictionaries, metadata, or data governance is helpful. Experience using Claude AI to support research, analysis, coding, or documentation is a plus. Familiarity with AI evaluation, Microsoft Fabric, Purview, Oracle, SQL Server, or higher education data is also welcome.
 
