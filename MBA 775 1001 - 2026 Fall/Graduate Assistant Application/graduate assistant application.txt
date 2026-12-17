@@ -144,7 +144,8 @@ or data governance is helpful. Experience using Claude AI to support research, a
 documentation is a plus. Familiarity with AI evaluation, Microsoft Fabric, Purview, Oracle, SQL Server, 
 or higher education data is also welcome.
 
-Experience with every tool is not required. Training and assignments will reflect each student’s skills and the project’s needs.
+Experience with every tool is not required. Training and assignments will reflect each student’s 
+skills and the project’s needs.
 
 Eligibility
 Applicants must be enrolled in a UNLV graduate program during the applicable appointment terms and meet university 
@@ -152,9 +153,6 @@ requirements for graduate student employment.
 
 Graduate Student Analyst – AI Data Governance and Evaluation
 Posted 5 days ago∙Apply by January 8, 2027 at 11:59 PM
-
-
-
 
 UNLV seeks two Graduate Student Analysts to support its AI Institutional Transformation 
 Learning Grant from February through September 2027. The students will help analyze and 
