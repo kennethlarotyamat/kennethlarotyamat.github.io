@@ -241,7 +241,8 @@ UNLV will reverse a common sequence of AI adoption by using AI to help build the
 
 To develop ways to work with student data, AI will use synthetic values (made-up examples) without seeing students’ personal identifiers. UNLV will check the results against actual data in a secure, controlled environment.
 
-UNLV will test the approach in three stages of increasing risk and confirm that the safeguards work before testing any tools directly with students. The stages are:
+UNLV will test the approach in three stages of increasing risk and confirm that the safeguards work before testing 
+any tools directly with students. The stages are:
 
 Research: Help faculty identify relevant funding opportunities and potential research collaborators.
 
