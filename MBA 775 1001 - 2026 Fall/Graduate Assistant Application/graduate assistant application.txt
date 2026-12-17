@@ -239,7 +239,8 @@ UNLV is one of 13 colleges and universities selected from 243 applicants across 
 
 UNLV will reverse a common sequence of AI adoption by using AI to help build the trusted data foundation before deploying tools that depend on it. AI will help find and organize data across university systems and flag conflicting definitions. University experts will decide which definitions to use so verified data can be shared across projects.
 
-To develop ways to work with student data, AI will use synthetic values (made-up examples) without seeing students’ personal identifiers. UNLV will check the results against actual data in a secure, controlled environment.
+To develop ways to work with student data, AI will use synthetic values (made-up examples) without seeing students’ 
+personal identifiers. UNLV will check the results against actual data in a secure, controlled environment.
 
 UNLV will test the approach in three stages of increasing risk and confirm that the safeguards work before testing 
 any tools directly with students. The stages are:
