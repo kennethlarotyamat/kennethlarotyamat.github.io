@@ -81,7 +81,8 @@ terms and meet university requirements for graduate student employment.
 
 UNLV Receives $150,000 Grant to Explore New Approach to AI in Higher Education
 
-NLV has received a $150,000 grant from the Gates Foundation to explore whether artificial intelligence (AI) can help the university better understand and use data to support students, advance research, and improve campus operations.
+NLV has received a $150,000 grant from the Gates Foundation to explore whether artificial 
+intelligence (AI) can help the university better understand and use data to support students, advance research, and improve campus operations.
 
 UNLV is one of 13 colleges and universities selected from 243 applicants across 45 states for the foundation's AI Transformation Learning Grants initiative.
 
